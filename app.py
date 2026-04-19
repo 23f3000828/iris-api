@@ -5,6 +5,7 @@ import numpy as np
 
 app = FastAPI()
 
+# Train model at startup
 iris = load_iris()
 model = DecisionTreeClassifier(random_state=42)
 model.fit(iris.data, iris.target)
